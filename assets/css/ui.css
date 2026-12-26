@@ -214,7 +214,11 @@ a.card:hover, .card--lift:hover { transform: translateY(-4px); box-shadow: var(-
 .prod-hero-copy .actions { margin-top: 32px; }
 .prod-hero-device { position: relative; display: grid; justify-items: center; gap: 22px; }
 .prod-hero-device::before { content: ""; position: absolute; width: 500px; height: 500px; border-radius: 50%; top: calc(10% - 60px); left: 50%; transform: translateX(-50%); background: radial-gradient(circle closest-side, rgba(28, 25, 23, 0.16), rgba(28, 25, 23, 0.07) 45%, transparent); z-index: 0; }
-.prod-hero-device .phone { z-index: 1; }
+.prod-hero-device .phone, .prod-hero-device .tablet { z-index: 1; }
+/* The part's own guide recording, playing in the hero device (assets/js/herovideo.js). */
+.prod-hero-video { display: block; width: 100%; height: 100%; object-fit: cover; background: #000; }
+.prod-demo-link { margin-top: 22px; }
+.prod-demo-link svg:first-child { fill: currentColor; width: 14px; height: 14px; }
 .prod-hero-device figcaption { position: relative; z-index: 1; display: grid; gap: 2px; max-width: 320px; text-align: center; font-size: 0.88rem; color: var(--mute); }
 .prod-hero-device figcaption strong { color: var(--ink); }
 @media (max-width: 900px) { .prod-hero-in { grid-template-columns: 1fr; } .prod-hero-device { order: -1; } .prod-hero-device .phone { --w: 230px; } }

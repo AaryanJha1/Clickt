@@ -1,5 +1,7 @@
 // Page registry: every page the build produces.
-export default [
+import { DEMO_ON } from './lib/demo.mjs';
+
+const pages = [
   {
     id: 'home', module: 'home', splash: true, file: 'index.html', path: '/', current: 'home', priority: 1.0,
     title: { key: 'meta.home.title' }, desc: { key: 'meta.home.desc' },
@@ -36,6 +38,11 @@ export default [
     id: 'presentation', module: 'product', module_key: 'presentation', file: 'pages/presentation.html', path: '/pages/presentation.html', current: 'presentation', priority: 0.8,
     title: { key: 'meta.presentation.title' }, desc: { key: 'meta.presentation.desc' },
     css: ['scenes'], scripts: ['scenes'],
+  },
+  {
+    id: 'demo', module: 'demo', file: 'pages/demo.html', path: '/pages/demo.html', current: 'demo', priority: 0.8,
+    title: { key: 'meta.demo.title' }, desc: { key: 'meta.demo.desc' },
+    css: ['scenes', 'demo'], scripts: ['demo'],
   },
   {
     id: 'clicktai', module: 'clicktai', file: 'pages/clicktai.html', path: '/pages/clicktai.html', current: 'clicktai', priority: 0.8,
@@ -134,3 +141,8 @@ export default [
     title: { key: 'meta.not-found.title' }, desc: { key: 'meta.not-found.desc' }, css: ['pages'], scripts: ['redirect'],
   },
 ];
+
+// The product demo (lib/demo.mjs): the Demo page, plus each product page's hero recording.
+export default DEMO_ON
+  ? pages.map((d) => (d.module === 'product' ? { ...d, scripts: [...d.scripts, 'herovideo'] } : d))
+  : pages.filter((d) => d.id !== 'demo');

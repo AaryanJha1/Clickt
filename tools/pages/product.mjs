@@ -1,6 +1,7 @@
 import { icon } from '../lib/icons.mjs';
 import { url, storeButtons, androidDialog } from '../lib/shell.mjs';
 import { approve, claim, reminder, checklist, charts, deck, notesScene } from '../lib/scenes.mjs';
+import { DEMO_ON, partById } from '../lib/demo.mjs';
 
 const img = (src, alt, w, h, extra = '') => `<img src="/assets/img/${src}" alt="${alt}" width="${w}" height="${h}" decoding="async" ${extra}>`;
 
@@ -84,6 +85,13 @@ export default function product(p, def) {
   </div>
 </section>` : '';
 
+  // The device in the hero: the part's own guide recording, playing on a loop (assets/js/
+  // herovideo.js), on the device it was recorded on. Without the demo: the screenshot.
+  const part = DEMO_ON && partById[k];
+  const heroDevice = part
+    ? `<div class="${part.device === 'ipad' ? 'tablet" style="--w:min(440px,82vw)' : 'phone" style="--w:min(310px,70vw)'}"><div class="screen"><video class="prod-hero-video" src="${part.media.lite}" poster="${part.media.poster}" width="${Math.round(part.w / 2)}" height="${Math.round(part.h / 2)}" muted loop playsinline preload="none" disablepictureinpicture data-hero-video ${p.at({ 'aria-label': 'demo.player.label' })}></video></div></div>`
+    : `<div class="phone" style="--w:min(310px,70vw)"><div class="screen">${img(M.phone, p.text(mp('deviceImgAlt')), 640, 1391, 'fetchpriority="high"')}</div></div>`;
+
   return `
 <section class="page-hero prod-hero" style="--mod:var(${M.color})">
   <span class="glow glow--blue" style="width:640px;height:640px;left:-12%;top:-30%"></span>
@@ -97,14 +105,14 @@ export default function product(p, def) {
       <div class="actions" data-reveal style="--d:3">
         ${storeButtons(p)}
       </div>
+      ${DEMO_ON ? `<a class="link-arrow prod-demo-link" href="${url('demo')}#${k}" data-reveal style="--d:4">${icon('play')}${p.t('demo.section.heroLink')}</a>` : ''}
     </div>
     <figure class="prod-hero-device" data-reveal="scale">
-      <div class="phone" style="--w:min(310px,70vw)"><div class="screen">${img(M.phone, p.text(mp('deviceImgAlt')), 640, 1391, 'fetchpriority="high"')}</div></div>
+      ${heroDevice}
       <figcaption><strong>${p.t(mp('deviceCaptionStrong'))}</strong><span>${p.t(mp('deviceCaptionText'))}</span></figcaption>
     </figure>
   </div>
 </section>
-
 <section class="section section--tight">
   <div class="wrap">
     <div class="sec-head">${p.e('span', 'prod.seeKicker', 'class="eyebrow"')}${p.e('h2', `prod.${M.scene}.title`, 'class="title" data-reveal="wipe"')}${p.e('p', `prod.${M.scene}.lead`, 'class="lead"')}</div>

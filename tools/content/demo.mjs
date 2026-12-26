@@ -1,0 +1,148 @@
+// Copy for the product demo: the Demo page (pages/demo.html) and the "step by step"
+// section on each product page. The step titles and lines come from the film itself
+// (demo-film.json, written by Video/series/demo-web.mjs), so the page always says
+// exactly what the film shows. They stay English in Nepali mode, like the film.
+import fs from 'node:fs';
+
+const film = JSON.parse(fs.readFileSync(new URL('./demo-film.json', import.meta.url), 'utf8'));
+const part = Object.fromEntries(film.parts.map((p) => [p.id, { name: p.name, line: p.line }]));
+const step = Object.fromEntries(film.parts.map((p) => [p.id, Object.fromEntries(p.steps.map((s) => [s.id, { t: s.title, l: s.line }]))]));
+
+export default {
+  en: {
+    siteShell: { product: { demo: 'Product demo' } },
+    shell: { menu: { demo: 'Every part of the app, step by step' } },
+    demo: {
+      crumb: 'Product demo',
+      kicker: 'Product demo',
+      title: 'Everything Clickt does, <em>step by step.</em>',
+      lead: 'Watch the real app go through every step, with its own guide and sample data. Go back any time, or jump straight to the part you need.',
+      facts: { steps: 'steps' },
+      watch: 'Start the demo',
+      player: {
+        label: 'The Clickt app, recorded with its own guide',
+        parts: 'Parts of the app',
+        introLine: 'It plays by itself, one step at a time. Go back to see a step again, or pick any step below.',
+        next: 'Next',
+        back: 'Previous step',
+        play: 'Play',
+        pause: 'Pause',
+        toggle: 'Pause or play',
+        zoom: 'Zoom in',
+        keys: 'Keys: ← →',
+        doneTitle: 'You have seen every step.',
+        nextPart: 'Next part',
+        again: 'Start again',
+      },
+      film: { watch: 'Watch the 5-minute film', label: 'The Clickt demo film, with music' },
+      find: {
+        kicker: 'Find a feature',
+        title: 'What do you want to <em>do?</em>',
+        lead: 'Type a task, or pick one below. Choose a step and the demo plays from there.',
+        label: 'Search the steps',
+        placeholder: 'Try “meeting”, “deadline” or “export”',
+        none: 'No step matches that yet. Try a shorter word, or one of the ideas above.',
+        clear: 'Clear',
+        ideas: {
+          record: 'Record a meeting',
+          tasks: 'Find tasks in a note',
+          repeat: 'Repeat a deadline',
+          assign: 'Give someone a task',
+          ask: 'Ask the team yes or no',
+          data: 'Import Excel or CSV',
+          question: 'Ask about my data',
+          export: 'Export to PowerPoint',
+          present: 'Present full screen',
+          ai: 'Everything AI does',
+        },
+      },
+      parts: {
+        kicker: 'The five parts',
+        title: 'Five parts, <em>one app.</em>',
+        lead: 'Each part has its own guide in the app. Start one here, or open its page to read more.',
+        watch: 'Watch this part',
+        more: 'More about',
+        includes: 'Includes',
+        on: { iphone: 'On iPhone', ipad: 'On iPad' },
+      },
+      end: {
+        kicker: 'Your turn',
+        title: 'Try it <em>yourself.</em>',
+        lead: 'Tap ? in Notes, Checklist, Teams, Builder or Presentation and the app walks you through it, step by step, with sample data. Nothing is saved.',
+      },
+      section: {
+        full: 'Watch all five parts',
+        heroLink: 'Watch the demo',
+      },
+      part,
+      step,
+    },
+  },
+  ne: {
+    siteShell: { product: { demo: 'प्रोडक्ट डेमो' } },
+    shell: { menu: { demo: 'एपका सबै भाग, चरणबद्ध रूपमा' } },
+    demo: {
+      crumb: 'प्रोडक्ट डेमो',
+      kicker: 'प्रोडक्ट डेमो',
+      title: 'Clickt ले गर्ने सबै काम, <em>चरणबद्ध रूपमा।</em>',
+      lead: 'वास्तविक एपले यसकै गाइड र नमुना डेटासहित हरेक चरण पार गरेको हेर्नुहोस्। जुनसुकै बेला पछाडि जानुहोस्, वा चाहिएको भागमा सिधै जानुहोस्।',
+      facts: { steps: 'चरण' },
+      watch: 'डेमो सुरु गर्नुहोस्',
+      player: {
+        label: 'Clickt एप, यसकै गाइडसहित रेकर्ड गरिएको',
+        parts: 'एपका भागहरू',
+        introLine: 'यो आफैं चल्छ, एक-एक चरण गरी। कुनै चरण फेरि हेर्न पछाडि जानुहोस्, वा तलबाट जुनसुकै चरण छान्नुहोस्।',
+        next: 'अर्को',
+        back: 'अघिल्लो चरण',
+        play: 'चलाउनुहोस्',
+        pause: 'रोक्नुहोस्',
+        toggle: 'रोक्नुहोस् वा चलाउनुहोस्',
+        zoom: 'नजिकबाट हेर्नुहोस्',
+        keys: 'कुञ्जी: ← →',
+        doneTitle: 'तपाईंले सबै चरण हेर्नुभयो।',
+        nextPart: 'अर्को भाग',
+        again: 'फेरि सुरु गर्नुहोस्',
+      },
+      film: { watch: '५ मिनेटको भिडियो हेर्नुहोस्', label: 'Clickt डेमो भिडियो, सङ्गीतसहित' },
+      find: {
+        kicker: 'सुविधा खोज्नुहोस्',
+        title: 'तपाईं के गर्न <em>चाहनुहुन्छ?</em>',
+        lead: 'काम टाइप गर्नुहोस्, वा तलबाट छान्नुहोस्। चरण छान्नुहोस्, डेमो त्यहीँबाट चल्छ।',
+        label: 'चरणहरू खोज्नुहोस्',
+        placeholder: '“meeting”, “deadline” वा “export” लेखेर हेर्नुहोस्',
+        none: 'त्यससँग मिल्ने चरण भेटिएन। छोटो शब्द, वा माथिका सुझाव प्रयोग गर्नुहोस्।',
+        clear: 'हटाउनुहोस्',
+        ideas: {
+          record: 'मिटिङ रेकर्ड गर्ने',
+          tasks: 'नोटबाट कार्य निकाल्ने',
+          repeat: 'दोहोरिने समयसीमा',
+          assign: 'कसैलाई कार्य दिने',
+          ask: 'टिमलाई हो/होइन सोध्ने',
+          data: 'Excel वा CSV ल्याउने',
+          question: 'डेटाबारे सोध्ने',
+          export: 'PowerPoint मा निर्यात',
+          present: 'पूरा स्क्रिनमा प्रस्तुत',
+          ai: 'एआईले गर्ने सबै',
+        },
+      },
+      parts: {
+        kicker: 'पाँच भाग',
+        title: 'पाँच भाग, <em>एउटै एप।</em>',
+        lead: 'एपमा हरेक भागको आफ्नै गाइड छ। यहीँबाट सुरु गर्नुहोस्, वा थप पढ्न त्यसको पृष्ठ खोल्नुहोस्।',
+        watch: 'यो भाग हेर्नुहोस्',
+        more: 'थप जानकारी:',
+        includes: 'समावेश',
+        on: { iphone: 'iPhone मा', ipad: 'iPad मा' },
+      },
+      end: {
+        kicker: 'अब तपाईंको पालो',
+        title: 'आफैं <em>प्रयोग गर्नुहोस्।</em>',
+        lead: 'Notes, Checklist, Teams, Builder वा Presentation मा ? थिच्नुहोस्, एपले नमुना डेटासहित चरणबद्ध रूपमा देखाउँछ। केही पनि सेभ हुँदैन।',
+      },
+      section: {
+        full: 'पाँचै भाग हेर्नुहोस्',
+        heroLink: 'डेमो हेर्नुहोस्',
+      },
+    },
+  },
+};

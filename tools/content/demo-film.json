@@ -1,0 +1,2640 @@
+{
+  "made": "2026-12-26",
+  "source": "Video/series/demo-web.mjs (do not edit by hand)",
+  "film": {
+    "duration": 301.8,
+    "src": "/assets/media/clickt-demo-720.mp4",
+    "lite": "/assets/media/clickt-demo-480.mp4",
+    "poster": "/assets/media/clickt-demo-poster.jpg"
+  },
+  "opening": {
+    "title": "Everything Clickt does",
+    "line": "Step by step, with the app's own guide."
+  },
+  "closing": {
+    "title": "Try it yourself",
+    "line": "Tap ? in any of these five parts.",
+    "small": "On iOS and Android · click-t.com"
+  },
+  "parts": [
+    {
+      "id": "notes",
+      "name": "Notes",
+      "device": "iphone",
+      "line": "Meetings, ideas and files, turned into work.",
+      "w": 1206,
+      "h": 2622,
+      "intro": {
+        "t": 0.6,
+        "next": [
+          0.7662,
+          0.5584,
+          0.1542,
+          0.0393
+        ],
+        "card": [
+          0.0406,
+          0.3844,
+          0.9204,
+          0.2319
+        ],
+        "spot": null,
+        "focus": [
+          0.0406,
+          0.3844,
+          0.9204,
+          0.2319
+        ]
+      },
+      "end": 55.842,
+      "steps": [
+        {
+          "id": "folders",
+          "title": "Folders",
+          "line": "Keep notes in folders, like School.",
+          "press": 1.381,
+          "t": 1.867,
+          "next": [
+            0.7662,
+            0.2822,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.1308,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0398,
+            0.074,
+            0.1103,
+            0.0439
+          ],
+          "focus": [
+            0.0398,
+            0.074,
+            0.9212,
+            0.2658
+          ]
+        },
+        {
+          "id": "add",
+          "title": "Make a note",
+          "line": "Add: new note, AI draft, recording or import.",
+          "press": 4.381,
+          "t": 4.867,
+          "next": [
+            0.7662,
+            0.3028,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1289,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.7662,
+            0.0763,
+            0.1866,
+            0.04
+          ],
+          "focus": [
+            0.0406,
+            0.0763,
+            0.9204,
+            0.2845
+          ]
+        },
+        {
+          "id": "write",
+          "title": "Just type",
+          "line": "Notes saves as you type.",
+          "press": 8.132,
+          "t": 9.2,
+          "next": [
+            0.7662,
+            0.8856,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0,
+            0.2014,
+            1,
+            0.7418
+          ],
+          "spot": null,
+          "focus": [
+            0,
+            0.2014,
+            1,
+            0.7418
+          ]
+        },
+        {
+          "id": "noteMenu",
+          "title": "More for this note",
+          "line": "Extract work, Insert file, Move, Pin and more.",
+          "press": 11.131,
+          "t": 11.634,
+          "next": [
+            0.7662,
+            0.3059,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.132,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.8507,
+            0.0732,
+            0.1003,
+            0.0461
+          ],
+          "focus": [
+            0.0406,
+            0.0732,
+            0.9204,
+            0.2906
+          ]
+        },
+        {
+          "id": "inserted",
+          "title": "A file, added",
+          "line": "Add a Word, text or Markdown file.",
+          "press": 15.131,
+          "t": 15.634,
+          "next": [
+            0.7662,
+            0.8856,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0,
+            0.2014,
+            1,
+            0.7418
+          ],
+          "spot": null,
+          "focus": [
+            0,
+            0.2014,
+            1,
+            0.7418
+          ]
+        },
+        {
+          "id": "extract",
+          "title": "Find the work",
+          "line": "AI finds the tasks in your note.",
+          "press": 18.631,
+          "t": 20.167,
+          "next": [
+            0.7662,
+            0.6865,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.5122,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.063,
+            0.46,
+            0.8731,
+            0.0393
+          ],
+          "focus": [
+            0.0406,
+            0.46,
+            0.9204,
+            0.2841
+          ]
+        },
+        {
+          "id": "sendWork",
+          "title": "Send it on",
+          "line": "Send each task to Checklist or Teams.",
+          "press": 22.132,
+          "t": 22.834,
+          "next": [
+            0.7662,
+            0.8253,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6514,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.1136,
+            0.8955,
+            0.772,
+            0.0553
+          ],
+          "focus": [
+            0.0406,
+            0.6514,
+            0.9204,
+            0.2994
+          ]
+        },
+        {
+          "id": "aiForm",
+          "title": "Create with AI",
+          "line": "Give a topic, and AI writes the note.",
+          "press": 25.631,
+          "t": 27.2,
+          "next": [
+            0.7662,
+            0.4363,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.2853,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.2311,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.2311,
+            0.9204,
+            0.2632
+          ]
+        },
+        {
+          "id": "aiDraft",
+          "title": "Check the draft",
+          "line": "Edit it, then save it as a note.",
+          "press": 29.381,
+          "t": 30,
+          "next": [
+            0.7662,
+            0.8375,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.6632,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0614,
+            0.3364,
+            0.8765,
+            0.3139
+          ],
+          "focus": [
+            0.0406,
+            0.3364,
+            0.9204,
+            0.5587
+          ]
+        },
+        {
+          "id": "importFile",
+          "title": "Bring in a file",
+          "line": "Word, text or Markdown becomes a new note.",
+          "press": 33.131,
+          "t": 34.834,
+          "next": [
+            0.7662,
+            0.3028,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1289,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.7662,
+            0.0763,
+            0.1866,
+            0.04
+          ],
+          "focus": [
+            0.0406,
+            0.0763,
+            0.9204,
+            0.2845
+          ]
+        },
+        {
+          "id": "imported",
+          "title": "The file is a note",
+          "line": "Paragraphs, lists and table rows, all editable.",
+          "press": 37.131,
+          "t": 37.634,
+          "next": [
+            0.7662,
+            0.5225,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.3715,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0614,
+            0.2471,
+            0.8765,
+            0.1117
+          ],
+          "focus": [
+            0.0406,
+            0.2471,
+            0.9204,
+            0.3333
+          ]
+        },
+        {
+          "id": "record",
+          "title": "Record a meeting",
+          "line": "Clickt writes down what's said, on this device.",
+          "press": 41.131,
+          "t": 41.634,
+          "next": [
+            0.7662,
+            0.3028,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1289,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.7662,
+            0.0763,
+            0.1866,
+            0.04
+          ],
+          "focus": [
+            0.0406,
+            0.0763,
+            0.9204,
+            0.2845
+          ]
+        },
+        {
+          "id": "summary",
+          "title": "Summary and action items",
+          "line": "On supported devices: summary, decisions, action items.",
+          "press": 44.882,
+          "t": 45.934,
+          "next": [
+            0.7662,
+            0.8818,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.7079,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0514,
+            0.2906,
+            0.8964,
+            0.4047
+          ],
+          "focus": [
+            0.0406,
+            0.2906,
+            0.9204,
+            0.6491
+          ]
+        },
+        {
+          "id": "speakers",
+          "title": "Who said what",
+          "line": "Each paragraph shows who spoke, and when.",
+          "press": 48.631,
+          "t": 49.167,
+          "next": [
+            0.7662,
+            0.627,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.476,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0514,
+            0.6972,
+            0.8964,
+            0.1156
+          ],
+          "focus": [
+            0.0406,
+            0.476,
+            0.9204,
+            0.3368
+          ]
+        },
+        {
+          "id": "languages",
+          "title": "English, Hindi and Nepali",
+          "line": "Tick Hindi or Nepali before you record.",
+          "press": 52.131,
+          "t": 53.134,
+          "next": [
+            0.7662,
+            0.5789,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.405,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0514,
+            0.6491,
+            0.8964,
+            0.0706
+          ],
+          "focus": [
+            0.0406,
+            0.405,
+            0.9204,
+            0.3146
+          ]
+        }
+      ],
+      "media": {
+        "src": "/assets/media/clickt-steps-notes.mp4",
+        "lite": "/assets/media/clickt-steps-notes-lite.mp4",
+        "poster": "/assets/media/clickt-steps-notes.jpg"
+      }
+    },
+    {
+      "id": "checklist",
+      "name": "Checklist",
+      "device": "iphone",
+      "line": "Everything you need to do, in one list.",
+      "w": 1206,
+      "h": 2622,
+      "intro": {
+        "t": 0.6,
+        "next": [
+          0.7662,
+          0.5469,
+          0.1542,
+          0.0393
+        ],
+        "card": [
+          0.0406,
+          0.3959,
+          0.9204,
+          0.209
+        ],
+        "spot": null,
+        "focus": [
+          0.0406,
+          0.3959,
+          0.9204,
+          0.209
+        ]
+      },
+      "end": 47.293,
+      "steps": [
+        {
+          "id": "add",
+          "title": "Add an item",
+          "line": "Add new item opens a short form.",
+          "press": 1.582,
+          "t": 2.1,
+          "next": [
+            0.7662,
+            0.3829,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.2544,
+            0.9204,
+            0.1861
+          ],
+          "spot": [
+            0.0622,
+            0.2021,
+            0.3922,
+            0.0393
+          ],
+          "focus": [
+            0.0406,
+            0.2021,
+            0.9204,
+            0.2384
+          ]
+        },
+        {
+          "id": "form",
+          "title": "What needs doing",
+          "line": "Write the task, with smaller steps inside.",
+          "press": 5.083,
+          "t": 6.333,
+          "next": [
+            0.7662,
+            0.4363,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.2853,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.2311,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.2311,
+            0.9204,
+            0.2632
+          ]
+        },
+        {
+          "id": "priority",
+          "title": "Priority and deadline",
+          "line": "Deadlines can repeat daily, weekly or monthly.",
+          "press": 8.582,
+          "t": 9.1,
+          "next": [
+            0.7662,
+            0.7971,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6232,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.063,
+            0.5713,
+            0.874,
+            0.0393
+          ],
+          "focus": [
+            0.0406,
+            0.5713,
+            0.9204,
+            0.2838
+          ]
+        },
+        {
+          "id": "tick",
+          "title": "Tick it off",
+          "line": "Tap the circle. Swipe left to edit.",
+          "press": 12.083,
+          "t": 12.767,
+          "next": [
+            0.7662,
+            0.6934,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.542,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0614,
+            0.7628,
+            0.8765,
+            0.0667
+          ],
+          "focus": [
+            0.0406,
+            0.542,
+            0.9204,
+            0.2876
+          ]
+        },
+        {
+          "id": "progress",
+          "title": "Progress",
+          "line": "See how much is done at a glance.",
+          "press": 15.583,
+          "t": 16.133,
+          "next": [
+            0.7662,
+            0.3951,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.2437,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.1937,
+            0.8731,
+            0.037
+          ],
+          "focus": [
+            0.0406,
+            0.1937,
+            0.9204,
+            0.259
+          ]
+        },
+        {
+          "id": "team",
+          "title": "From Teams",
+          "line": "Tasks from your team show here, marked T.",
+          "press": 18.833,
+          "t": 19.367,
+          "next": [
+            0.7662,
+            0.7879,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.6137,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0614,
+            0.4928,
+            0.8765,
+            0.1079
+          ],
+          "focus": [
+            0.0406,
+            0.4928,
+            0.9204,
+            0.3528
+          ]
+        },
+        {
+          "id": "elsewhere",
+          "title": "From Notes and ClicktAI",
+          "line": "Tasks from Notes and ClicktAI land here too.",
+          "press": 22.333,
+          "t": 22.867,
+          "next": [
+            0.7662,
+            0.849,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.6747,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0614,
+            0.5744,
+            0.8765,
+            0.0873
+          ],
+          "focus": [
+            0.0406,
+            0.5744,
+            0.9204,
+            0.3322
+          ]
+        },
+        {
+          "id": "deadline",
+          "title": "Deadlines in Calendar",
+          "line": "Every deadline also shows in Calendar.",
+          "press": 26.333,
+          "t": 26.867,
+          "next": [
+            0.7662,
+            0.6102,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.4359,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0614,
+            0.6796,
+            0.8765,
+            0.0652
+          ],
+          "focus": [
+            0.0406,
+            0.4359,
+            0.9204,
+            0.3089
+          ]
+        },
+        {
+          "id": "dueList",
+          "title": "The Due list",
+          "line": "What's due that day, soonest first.",
+          "press": 29.583,
+          "t": 30.233,
+          "next": [
+            0.7662,
+            0.7384,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.5873,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0622,
+            0.5164,
+            0.8748,
+            0.0584
+          ],
+          "focus": [
+            0.0406,
+            0.5164,
+            0.9204,
+            0.2799
+          ]
+        },
+        {
+          "id": "copilot",
+          "title": "Checklist Copilot",
+          "line": "Copilot drafts a checklist from your goal.",
+          "press": 32.832,
+          "t": 33.4,
+          "next": [
+            0.7662,
+            0.2845,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1335,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.8574,
+            0.0717,
+            0.097,
+            0.0492
+          ],
+          "focus": [
+            0.0406,
+            0.0717,
+            0.9204,
+            0.2708
+          ]
+        },
+        {
+          "id": "ask",
+          "title": "Say what you need",
+          "line": "Describe the outcome in your own words.",
+          "press": 36.083,
+          "t": 37.2,
+          "next": [
+            0.7662,
+            0.6125,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.4382,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0224,
+            0.6819,
+            0.9544,
+            0.2689
+          ],
+          "focus": [
+            0.0224,
+            0.4382,
+            0.9544,
+            0.5126
+          ]
+        },
+        {
+          "id": "draft",
+          "title": "Check the draft",
+          "line": "Nothing is added until you save it.",
+          "press": 39.833,
+          "t": 40.467,
+          "next": [
+            0.7662,
+            0.6758,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.5248,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0597,
+            0.4561,
+            0.6957,
+            0.0561
+          ],
+          "focus": [
+            0.0406,
+            0.4561,
+            0.9204,
+            0.2777
+          ]
+        },
+        {
+          "id": "review",
+          "title": "One item, steps inside",
+          "line": "Change anything, then add it to your list.",
+          "press": 43.333,
+          "t": 44.9,
+          "next": [
+            0.7662,
+            0.7124,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.5381,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.1609,
+            0.7818,
+            0.6973,
+            0.0645
+          ],
+          "focus": [
+            0.0406,
+            0.5381,
+            0.9204,
+            0.3082
+          ]
+        }
+      ],
+      "media": {
+        "src": "/assets/media/clickt-steps-checklist.mp4",
+        "lite": "/assets/media/clickt-steps-checklist-lite.mp4",
+        "poster": "/assets/media/clickt-steps-checklist.jpg"
+      }
+    },
+    {
+      "id": "teams",
+      "name": "Teams",
+      "device": "iphone",
+      "line": "Give your team work, and see it done.",
+      "w": 1206,
+      "h": 2622,
+      "intro": {
+        "t": 0.6,
+        "next": [
+          0.7662,
+          0.5584,
+          0.1542,
+          0.0393
+        ],
+        "card": [
+          0.0406,
+          0.3844,
+          0.9204,
+          0.2319
+        ],
+        "spot": null,
+        "focus": [
+          0.0406,
+          0.3844,
+          0.9204,
+          0.2319
+        ]
+      },
+      "end": 90.208,
+      "steps": [
+        {
+          "id": "addTeam",
+          "title": "Start a team",
+          "line": "Tap + to make a new team.",
+          "press": 1.75,
+          "t": 2.267,
+          "next": [
+            0.7662,
+            0.7918,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.6404,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.7927,
+            0.8612,
+            0.175,
+            0.0805
+          ],
+          "focus": [
+            0.0406,
+            0.6404,
+            0.927,
+            0.3013
+          ]
+        },
+        {
+          "id": "setup",
+          "title": "Name it and set a goal",
+          "line": "The goal shows under the team's name.",
+          "press": 5.25,
+          "t": 6.4,
+          "next": [
+            0.7662,
+            0.6545,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.4805,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0614,
+            0.3364,
+            0.8765,
+            0.1316
+          ],
+          "focus": [
+            0.0406,
+            0.3364,
+            0.9204,
+            0.376
+          ]
+        },
+        {
+          "id": "created",
+          "title": "Your team is ready",
+          "line": "Next, add people with + at the top.",
+          "press": 9.499,
+          "t": 10.6,
+          "next": [
+            0.7662,
+            0.2868,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.1354,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.5821,
+            0.0694,
+            0.1153,
+            0.053
+          ],
+          "focus": [
+            0.0406,
+            0.0694,
+            0.9204,
+            0.275
+          ]
+        },
+        {
+          "id": "members",
+          "title": "Find someone",
+          "line": "Search by username, then pick them.",
+          "press": 13.499,
+          "t": 14.6,
+          "next": [
+            0.7662,
+            0.5423,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.3909,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.3364,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.3364,
+            0.9204,
+            0.2635
+          ]
+        },
+        {
+          "id": "sendRequest",
+          "title": "Send an add request",
+          "line": "They join only if they say yes.",
+          "press": 16.5,
+          "t": 17.067,
+          "next": [
+            0.7662,
+            0.8734,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.722,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0622,
+            0.6445,
+            0.8748,
+            0.0645
+          ],
+          "focus": [
+            0.0406,
+            0.6445,
+            0.9204,
+            0.2864
+          ]
+        },
+        {
+          "id": "sitaInbox",
+          "title": "Sita gets the request",
+          "line": "The i lights up when a request waits.",
+          "press": 20.249,
+          "t": 20.967,
+          "next": [
+            0.7662,
+            0.4401,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.2521,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.8823,
+            0.1953,
+            0.0954,
+            0.0439
+          ],
+          "focus": [
+            0.0406,
+            0.1953,
+            0.937,
+            0.3028
+          ]
+        },
+        {
+          "id": "sitaAnswers",
+          "title": "Yes or no",
+          "line": "She can join, or turn it down.",
+          "press": 24.25,
+          "t": 25.334,
+          "next": [
+            0.7662,
+            0.566,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.3776,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0622,
+            0.3089,
+            0.5008,
+            0.0561
+          ],
+          "focus": [
+            0.0406,
+            0.3089,
+            0.9204,
+            0.3146
+          ]
+        },
+        {
+          "id": "sitaJoined",
+          "title": "Sita is in",
+          "line": "The team is now in her Team List.",
+          "press": 27.749,
+          "t": 28.434,
+          "next": [
+            0.7662,
+            0.5912,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.4027,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0041,
+            0.2982,
+            0.9909,
+            0.0919
+          ],
+          "focus": [
+            0.0041,
+            0.2982,
+            0.9909,
+            0.3505
+          ]
+        },
+        {
+          "id": "newTask",
+          "title": "Give someone a task",
+          "line": "Pick Task, then tap New Task.",
+          "press": 31.5,
+          "t": 32.167,
+          "next": [
+            0.7662,
+            0.7628,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6346,
+            0.9204,
+            0.1861
+          ],
+          "spot": [
+            0.4942,
+            0.833,
+            0.4536,
+            0.069
+          ],
+          "focus": [
+            0.0406,
+            0.6346,
+            0.9204,
+            0.2674
+          ]
+        },
+        {
+          "id": "taskForm",
+          "title": "Fill in the task",
+          "line": "A title, who does it, maybe a deadline.",
+          "press": 35,
+          "t": 36.134,
+          "next": [
+            0.7662,
+            0.4828,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.3314,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.2769,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.2769,
+            0.9204,
+            0.2635
+          ]
+        },
+        {
+          "id": "taskSent",
+          "title": "The task is sent",
+          "line": "It stays open until Sita finishes it.",
+          "press": 39,
+          "t": 39.7,
+          "next": [
+            0.7662,
+            0.7391,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.5881,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0614,
+            0.4798,
+            0.5216,
+            0.0957
+          ],
+          "focus": [
+            0.0406,
+            0.4798,
+            0.9204,
+            0.3173
+          ]
+        },
+        {
+          "id": "newInvite",
+          "title": "Ask a yes-or-no question",
+          "line": "Invites get a yes or no from members.",
+          "press": 42.748,
+          "t": 43.3,
+          "next": [
+            0.7662,
+            0.7628,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6117,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.4942,
+            0.833,
+            0.4536,
+            0.069
+          ],
+          "focus": [
+            0.0406,
+            0.6117,
+            0.9204,
+            0.2902
+          ]
+        },
+        {
+          "id": "inviteForm",
+          "title": "Write the invite",
+          "line": "Type the question and pick who gets it.",
+          "press": 46.748,
+          "t": 47.834,
+          "next": [
+            0.7662,
+            0.4828,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.3314,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.2769,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.2769,
+            0.9204,
+            0.2635
+          ]
+        },
+        {
+          "id": "announce",
+          "title": "Tell the whole team",
+          "line": "Announcements go on the team's board.",
+          "press": 50.499,
+          "t": 51.167,
+          "next": [
+            0.7662,
+            0.7628,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6117,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0514,
+            0.833,
+            0.4536,
+            0.069
+          ],
+          "focus": [
+            0.0406,
+            0.6117,
+            0.9204,
+            0.2902
+          ]
+        },
+        {
+          "id": "announceForm",
+          "title": "Write it and post",
+          "line": "Write the message, then tap Post.",
+          "press": 53.999,
+          "t": 55.067,
+          "next": [
+            0.7662,
+            0.7376,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.5862,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0614,
+            0.3959,
+            0.8765,
+            0.1773
+          ],
+          "focus": [
+            0.0406,
+            0.3959,
+            0.9204,
+            0.3993
+          ]
+        },
+        {
+          "id": "sitaTask",
+          "title": "Sita sees her task",
+          "line": "Her tasks are listed in one place.",
+          "press": 57.5,
+          "t": 58.2,
+          "next": [
+            0.7662,
+            0.7765,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.5881,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0614,
+            0.4798,
+            0.5216,
+            0.0957
+          ],
+          "focus": [
+            0.0406,
+            0.4798,
+            0.9204,
+            0.3543
+          ]
+        },
+        {
+          "id": "sitaCompletes",
+          "title": "Mark it complete",
+          "line": "One tap tells Aarav it's done.",
+          "press": 61.25,
+          "t": 61.9,
+          "next": [
+            0.7662,
+            0.3371,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1491,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0423,
+            0.4073,
+            0.9146,
+            0.2796
+          ],
+          "focus": [
+            0.0406,
+            0.1491,
+            0.9204,
+            0.5378
+          ]
+        },
+        {
+          "id": "sitaInvite",
+          "title": "Sita answers the invite",
+          "line": "She answers under Invite: yes or no.",
+          "press": 64.5,
+          "t": 65.134,
+          "next": [
+            0.7662,
+            0.778,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.59,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0614,
+            0.4798,
+            0.7703,
+            0.0973
+          ],
+          "focus": [
+            0.0406,
+            0.4798,
+            0.9204,
+            0.3562
+          ]
+        },
+        {
+          "id": "sitaReplies",
+          "title": "Yes or no",
+          "line": "Aarav sees her answer under Responses.",
+          "press": 68.25,
+          "t": 68.9,
+          "next": [
+            0.7662,
+            0.2929,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.1045,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.0415,
+            0.3623,
+            0.9163,
+            0.3688
+          ],
+          "focus": [
+            0.0406,
+            0.1045,
+            0.9204,
+            0.6266
+          ]
+        },
+        {
+          "id": "sitaBoard",
+          "title": "The announcement board",
+          "line": "Red means there's something new to read.",
+          "press": 71.5,
+          "t": 72,
+          "next": [
+            0.7662,
+            0.3234,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.1354,
+            0.9204,
+            0.246
+          ],
+          "spot": [
+            0.7114,
+            0.0694,
+            0.1153,
+            0.053
+          ],
+          "focus": [
+            0.0406,
+            0.0694,
+            0.9204,
+            0.312
+          ]
+        },
+        {
+          "id": "ownerSees",
+          "title": "Aarav sees it's done",
+          "line": "Her task now shows as completed.",
+          "press": 75,
+          "t": 75.667,
+          "next": [
+            0.7662,
+            0.8452,
+            0.1542,
+            0.0393
+          ],
+          "card": [
+            0.0406,
+            0.6941,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.0614,
+            0.6056,
+            0.4403,
+            0.0759
+          ],
+          "focus": [
+            0.0406,
+            0.6056,
+            0.9204,
+            0.2975
+          ]
+        },
+        {
+          "id": "copilot",
+          "title": "Just say what you need",
+          "line": "Type a goal, and Copilot drafts the work.",
+          "press": 78.5,
+          "t": 79.6,
+          "next": [
+            0.7662,
+            0.6125,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.4382,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0224,
+            0.6819,
+            0.9544,
+            0.2689
+          ],
+          "focus": [
+            0.0224,
+            0.4382,
+            0.9544,
+            0.5126
+          ]
+        },
+        {
+          "id": "copilotPlan",
+          "title": "A plan to check",
+          "line": "Nothing is sent until you check it.",
+          "press": 82.748,
+          "t": 83.4,
+          "next": [
+            0.7662,
+            0.7681,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.5938,
+            0.9204,
+            0.2319
+          ],
+          "spot": [
+            0.0531,
+            0.5256,
+            0.3806,
+            0.0553
+          ],
+          "focus": [
+            0.0406,
+            0.5256,
+            0.9204,
+            0.3002
+          ]
+        },
+        {
+          "id": "copilotForm",
+          "title": "Check, then send",
+          "line": "The form is filled in. You send it.",
+          "press": 86.5,
+          "t": 87.967,
+          "next": [
+            0.7662,
+            0.4828,
+            0.1542,
+            0.0389
+          ],
+          "card": [
+            0.0406,
+            0.3314,
+            0.9204,
+            0.209
+          ],
+          "spot": [
+            0.063,
+            0.2769,
+            0.874,
+            0.0416
+          ],
+          "focus": [
+            0.0406,
+            0.2769,
+            0.9204,
+            0.2635
+          ]
+        }
+      ],
+      "media": {
+        "src": "/assets/media/clickt-steps-teams.mp4",
+        "lite": "/assets/media/clickt-steps-teams-lite.mp4",
+        "poster": "/assets/media/clickt-steps-teams.jpg"
+      }
+    },
+    {
+      "id": "builder",
+      "name": "Builder",
+      "device": "ipad",
+      "line": "Turn a spreadsheet into charts and pages.",
+      "w": 1668,
+      "h": 2420,
+      "intro": {
+        "t": 0.6,
+        "next": [
+          0.6349,
+          0.5426,
+          0.0743,
+          0.0285
+        ],
+        "card": [
+          0.2722,
+          0.4161,
+          0.4556,
+          0.1678
+        ],
+        "spot": null,
+        "focus": [
+          0.2722,
+          0.4161,
+          0.4556,
+          0.1678
+        ]
+      },
+      "end": 42.207,
+      "steps": [
+        {
+          "id": "addData",
+          "title": "Add your data",
+          "line": "Import CSV, Excel or JSON, or type it.",
+          "press": 1.495,
+          "t": 1.967,
+          "next": [
+            0.3915,
+            0.888,
+            0.0749,
+            0.0281
+          ],
+          "card": [
+            0.0294,
+            0.7777,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0132,
+            0.938,
+            0.488,
+            0.045
+          ],
+          "focus": [
+            0.0132,
+            0.7777,
+            0.488,
+            0.2054
+          ]
+        },
+        {
+          "id": "file",
+          "title": "Your files",
+          "line": "Each file, with its rows and columns.",
+          "press": 5.246,
+          "t": 5.767,
+          "next": [
+            0.6349,
+            0.3079,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.1979,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0054,
+            0.1198,
+            0.9892,
+            0.069
+          ],
+          "focus": [
+            0.0054,
+            0.1198,
+            0.9892,
+            0.2293
+          ]
+        },
+        {
+          "id": "preview",
+          "title": "Check the data",
+          "line": "The first rows, to check it read correctly.",
+          "press": 8.496,
+          "t": 9.834,
+          "next": [
+            0.6349,
+            0.8789,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.7686,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0396,
+            0.0777,
+            0.9215,
+            0.6822
+          ],
+          "focus": [
+            0.0396,
+            0.0777,
+            0.9215,
+            0.8421
+          ]
+        },
+        {
+          "id": "columns",
+          "title": "Column types",
+          "line": "Numbers, dates or words, worked out for you.",
+          "press": 12.247,
+          "t": 12.867,
+          "next": [
+            0.6349,
+            0.2748,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.1483,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.0408,
+            0.1083,
+            0.9185,
+            0.031
+          ],
+          "focus": [
+            0.0408,
+            0.1083,
+            0.9185,
+            0.2079
+          ]
+        },
+        {
+          "id": "outputs",
+          "title": "Charts, tables and text",
+          "line": "Choose how many of each you want.",
+          "press": 15.746,
+          "t": 16.267,
+          "next": [
+            0.6349,
+            0.6715,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.5612,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0396,
+            0.2769,
+            0.9215,
+            0.2756
+          ],
+          "focus": [
+            0.0396,
+            0.2769,
+            0.9215,
+            0.4355
+          ]
+        },
+        {
+          "id": "run",
+          "title": "Run Analysis",
+          "line": "Your choices become pages you can edit.",
+          "press": 19.497,
+          "t": 20.034,
+          "next": [
+            0.72,
+            0.8764,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.3573,
+            0.7661,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.1912,
+            0.9264,
+            0.7896,
+            0.0566
+          ],
+          "focus": [
+            0.1912,
+            0.7661,
+            0.7896,
+            0.2169
+          ]
+        },
+        {
+          "id": "copilot",
+          "title": "Analysis Copilot",
+          "line": "Ask about your data in plain words.",
+          "press": 22.747,
+          "t": 23.267,
+          "next": [
+            0.8879,
+            0.1814,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.5252,
+            0.0715,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.9388,
+            0.0264,
+            0.0462,
+            0.036
+          ],
+          "focus": [
+            0.5252,
+            0.0264,
+            0.4598,
+            0.1963
+          ]
+        },
+        {
+          "id": "ask",
+          "title": "Ask a question",
+          "line": "It answers with the numbers behind it.",
+          "press": 25.997,
+          "t": 27.2,
+          "next": [
+            0.6349,
+            0.8062,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.6798,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.1631,
+            0.5992,
+            0.6745,
+            0.0715
+          ],
+          "focus": [
+            0.1631,
+            0.5992,
+            0.6745,
+            0.2483
+          ]
+        },
+        {
+          "id": "findings",
+          "title": "What it found",
+          "line": "Each finding comes with its numbers.",
+          "press": 29.497,
+          "t": 30.2,
+          "next": [
+            0.6349,
+            0.588,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.4777,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.1805,
+            0.4248,
+            0.6397,
+            0.0442
+          ],
+          "focus": [
+            0.1805,
+            0.4248,
+            0.6397,
+            0.2041
+          ]
+        },
+        {
+          "id": "report",
+          "title": "The report",
+          "line": "Check the pages, then apply them.",
+          "press": 32.747,
+          "t": 34.134,
+          "next": [
+            0.6349,
+            0.826,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.6996,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.1631,
+            0.2959,
+            0.6745,
+            0.3946
+          ],
+          "focus": [
+            0.1631,
+            0.2959,
+            0.6745,
+            0.5715
+          ]
+        },
+        {
+          "id": "pages",
+          "title": "Your pages",
+          "line": "Move, resize, and change any chart.",
+          "press": 35.746,
+          "t": 37.067,
+          "next": [
+            0.6349,
+            0.9293,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0,
+            0.1136,
+            1,
+            0.8736
+          ],
+          "spot": null,
+          "focus": [
+            0,
+            0.1136,
+            1,
+            0.8736
+          ]
+        },
+        {
+          "id": "menu",
+          "title": "The + menu",
+          "line": "Add pages, or send them to Presentation.",
+          "press": 38.747,
+          "t": 39.234,
+          "next": [
+            0.8879,
+            0.2293,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.5252,
+            0.119,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.9245,
+            0.0653,
+            0.0653,
+            0.045
+          ],
+          "focus": [
+            0.5252,
+            0.0653,
+            0.4646,
+            0.205
+          ]
+        }
+      ],
+      "media": {
+        "src": "/assets/media/clickt-steps-builder.mp4",
+        "lite": "/assets/media/clickt-steps-builder-lite.mp4",
+        "poster": "/assets/media/clickt-steps-builder.jpg"
+      }
+    },
+    {
+      "id": "presentation",
+      "name": "Presentation",
+      "device": "ipad",
+      "line": "Make a deck, then present or export it.",
+      "w": 1668,
+      "h": 2420,
+      "intro": {
+        "t": 0.6,
+        "next": [
+          0.6349,
+          0.5426,
+          0.0743,
+          0.0285
+        ],
+        "card": [
+          0.2722,
+          0.4161,
+          0.4556,
+          0.1678
+        ],
+        "spot": null,
+        "focus": [
+          0.2722,
+          0.4161,
+          0.4556,
+          0.1678
+        ]
+      },
+      "end": 52.264,
+      "steps": [
+        {
+          "id": "addDeck",
+          "title": "Start a deck",
+          "line": "Pick a theme. Slides are ready to fill.",
+          "press": 1.555,
+          "t": 2.067,
+          "next": [
+            0.6349,
+            0.8781,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.7512,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.0228,
+            0.9281,
+            0.955,
+            0.055
+          ],
+          "focus": [
+            0.0228,
+            0.7512,
+            0.955,
+            0.2318
+          ]
+        },
+        {
+          "id": "deck",
+          "title": "Your decks",
+          "line": "Each deck shows its slides and theme.",
+          "press": 5.304,
+          "t": 5.8,
+          "next": [
+            0.6361,
+            0.3566,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2734,
+            0.2298,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.3153,
+            0.1537,
+            0.3711,
+            0.0674
+          ],
+          "focus": [
+            0.2734,
+            0.1537,
+            0.4556,
+            0.2438
+          ]
+        },
+        {
+          "id": "canvas",
+          "title": "Edit a slide",
+          "line": "Tap text to edit, drag to move.",
+          "press": 8.555,
+          "t": 9.767,
+          "next": [
+            0.6349,
+            0.9095,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.7826,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.0108,
+            0.2,
+            0.979,
+            0.574
+          ],
+          "focus": [
+            0.0108,
+            0.2,
+            0.979,
+            0.7504
+          ]
+        },
+        {
+          "id": "brand",
+          "title": "Brand & Rules",
+          "line": "Theme, colours and fonts. Your words stay.",
+          "press": 12.056,
+          "t": 12.567,
+          "next": [
+            0.3819,
+            0.3219,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.0192,
+            0.2116,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0108,
+            0.162,
+            0.2116,
+            0.0409
+          ],
+          "focus": [
+            0.0108,
+            0.162,
+            0.464,
+            0.2008
+          ]
+        },
+        {
+          "id": "slideCopilot",
+          "title": "Slide Copilot",
+          "line": "Ask AI to change or add slides.",
+          "press": 15.555,
+          "t": 16.067,
+          "next": [
+            0.8879,
+            0.1814,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.5252,
+            0.0715,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.9376,
+            0.0264,
+            0.0462,
+            0.036
+          ],
+          "focus": [
+            0.5252,
+            0.0264,
+            0.4586,
+            0.1963
+          ]
+        },
+        {
+          "id": "slideAsk",
+          "title": "Ask for a change",
+          "line": "Copilot shows you a preview first.",
+          "press": 18.805,
+          "t": 19.934,
+          "next": [
+            0.6349,
+            0.7558,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.6459,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.1631,
+            0.5653,
+            0.6745,
+            0.0715
+          ],
+          "focus": [
+            0.1631,
+            0.5653,
+            0.6745,
+            0.2318
+          ]
+        },
+        {
+          "id": "slidePreview",
+          "title": "Check, then apply",
+          "line": "Apply adds it. Undo takes it out.",
+          "press": 22.305,
+          "t": 22.934,
+          "next": [
+            0.5402,
+            0.5806,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.1775,
+            0.4537,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.1631,
+            0.3711,
+            0.4838,
+            0.074
+          ],
+          "focus": [
+            0.1631,
+            0.3711,
+            0.4838,
+            0.2504
+          ]
+        },
+        {
+          "id": "newSlide",
+          "title": "The new slide",
+          "line": "It matches the deck's theme. Edit freely.",
+          "press": 25.804,
+          "t": 26.5,
+          "next": [
+            0.6349,
+            0.893,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.7826,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.0108,
+            0.2,
+            0.979,
+            0.574
+          ],
+          "focus": [
+            0.0108,
+            0.2,
+            0.979,
+            0.7339
+          ]
+        },
+        {
+          "id": "present",
+          "title": "Present",
+          "line": "Full screen, with notes and a timer.",
+          "press": 29.305,
+          "t": 29.8,
+          "next": [
+            0.6349,
+            0.2988,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.1723,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.3363,
+            0.1215,
+            0.3267,
+            0.0417
+          ],
+          "focus": [
+            0.2722,
+            0.1215,
+            0.4556,
+            0.2186
+          ]
+        },
+        {
+          "id": "presenting",
+          "title": "Presenting",
+          "line": "On a second screen, only the slide shows.",
+          "press": 32.305,
+          "t": 33.167,
+          "next": [
+            0.6349,
+            0.5426,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.4161,
+            0.4556,
+            0.1678
+          ],
+          "spot": null,
+          "focus": [
+            0.2722,
+            0.4161,
+            0.4556,
+            0.1678
+          ]
+        },
+        {
+          "id": "export",
+          "title": "Export",
+          "line": "PowerPoint, PDF, HTML or a Clickt deck.",
+          "press": 35.554,
+          "t": 36.334,
+          "next": [
+            0.8879,
+            0.2996,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.5252,
+            0.1727,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.6595,
+            0.1215,
+            0.3303,
+            0.0426
+          ],
+          "focus": [
+            0.5252,
+            0.1215,
+            0.4646,
+            0.219
+          ]
+        },
+        {
+          "id": "decksCopilot",
+          "title": "Decks Copilot",
+          "line": "A whole deck from a short brief.",
+          "press": 38.554,
+          "t": 39.6,
+          "next": [
+            0.7836,
+            0.1814,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.4209,
+            0.0715,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.6259,
+            0.0264,
+            0.0462,
+            0.036
+          ],
+          "focus": [
+            0.4209,
+            0.0264,
+            0.4556,
+            0.1963
+          ]
+        },
+        {
+          "id": "animate",
+          "title": "Animate slides",
+          "line": "Turn animation on now, or later.",
+          "press": 41.804,
+          "t": 42.967,
+          "next": [
+            0.6349,
+            0.65,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.2722,
+            0.5236,
+            0.4556,
+            0.1678
+          ],
+          "spot": [
+            0.1853,
+            0.4793,
+            0.6295,
+            0.0351
+          ],
+          "focus": [
+            0.1853,
+            0.4793,
+            0.6295,
+            0.212
+          ]
+        },
+        {
+          "id": "generate",
+          "title": "Generate the deck",
+          "line": "Copilot writes every slide for you to check.",
+          "press": 44.804,
+          "t": 45.334,
+          "next": [
+            0.4119,
+            0.8029,
+            0.0743,
+            0.0285
+          ],
+          "card": [
+            0.0492,
+            0.693,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.1847,
+            0.6554,
+            0.1841,
+            0.0285
+          ],
+          "focus": [
+            0.0492,
+            0.6554,
+            0.4556,
+            0.1888
+          ]
+        },
+        {
+          "id": "review",
+          "title": "Check, then create",
+          "line": "Nothing is saved until you tap Create Deck.",
+          "press": 48.553,
+          "t": 49.167,
+          "next": [
+            0.6349,
+            0.7302,
+            0.0743,
+            0.0281
+          ],
+          "card": [
+            0.2722,
+            0.6198,
+            0.4556,
+            0.1512
+          ],
+          "spot": [
+            0.1847,
+            0.3843,
+            0.6313,
+            0.2269
+          ],
+          "focus": [
+            0.1847,
+            0.3843,
+            0.6313,
+            0.3868
+          ]
+        }
+      ],
+      "media": {
+        "src": "/assets/media/clickt-steps-presentation.mp4",
+        "lite": "/assets/media/clickt-steps-presentation-lite.mp4",
+        "poster": "/assets/media/clickt-steps-presentation.jpg"
+      }
+    }
+  ]
+}

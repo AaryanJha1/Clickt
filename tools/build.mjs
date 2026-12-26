@@ -8,14 +8,14 @@ import { ROOT, SITE, loadDictionaries, createPage } from './lib/core.mjs';
 import { document_ } from './lib/shell.mjs';
 import { splashHead, splashBody } from './lib/splash.mjs';
 
-const dict = await loadDictionaries(['shell', 'home', 'product', 'meta', 'fixes', 'notes', 'trust']);
+const dict = await loadDictionaries(['shell', 'home', 'product', 'meta', 'fixes', 'notes', 'trust', 'demo']);
 // Root-absolute links (/assets/…, /pages/…, /) become relative to the page, so the site
 // also works when index.html is opened straight from disk, not only from a web root.
 const relativize = (rel, html) => {
   const up = '../'.repeat(rel.split('/').length - 1);
   const fix = (v) => (v === '/' ? `${up}index.html` : `${up}${v.slice(1)}`);
   return html
-    .replace(/(\s(?:href|src))="(\/(?!\/)[^"]*)"/g, (m, a, v) => `${a}="${fix(v)}"`)
+    .replace(/(\s(?:href|src|poster|data-src|data-lite-src))="(\/(?!\/)[^"]*)"/g, (m, a, v) => `${a}="${fix(v)}"`)
     .replace(/url\((['"]?)(\/(?!\/)[^)'"]*)\1\)/g, (m, q, v) => `url(${q}${fix(v)}${q})`)
     .replace(/(location\.replace\(')\/(pages\/[^']*)'/g, (m, a, v) => `${a}${up}${v}'`);
 };

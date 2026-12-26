@@ -403,3 +403,4 @@ html.perf-lite .ambient-glow, html.perf-lite .glow, html.perf-lite .hfx-glow { a
 html.perf-lite .site-header.is-scrolled, html.perf-lite body.menu-open .site-header { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
 html.perf-lite .chip, html.perf-lite .hero-in .slate, html.perf-lite .dialog::backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; }
 html.perf-lite [data-reveal] { transition-duration: 0.5s; }
+html.perf-lite .ds.is-tap .ds-ring::after, html.perf-lite .ds-cap.is-in { animation: none; } /* demo: the guide's tap, step words */

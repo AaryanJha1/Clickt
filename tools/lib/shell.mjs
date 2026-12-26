@@ -1,6 +1,7 @@
 // Shared document shell: <head>, header, mobile menu, footer.
 import { icon } from './icons.mjs';
 import { SITE, APP_STORE, EMAIL, SOCIAL, esc } from './core.mjs';
+import { DEMO_ON } from './demo.mjs';
 
 export const url = (name) => (name === 'home' ? '/' : `/pages/${name}.html`);
 
@@ -13,6 +14,10 @@ const PRODUCT = [
   ['clicktai', 'ai', '--blue'],
   ['pricing', 'plans', '--ink'],
 ];
+// The Product menu (desktop and phone) opens with the demo; the footer keeps it last.
+const DEMO_TILE = ['demo', 'play', '--blue'];
+const MENU = DEMO_ON ? [DEMO_TILE, ...PRODUCT] : PRODUCT;
+const FOOTER_PRODUCT = DEMO_ON ? [...PRODUCT, DEMO_TILE] : PRODUCT;
 const INDUSTRIES = ['schools', 'healthcare', 'banks', 'ngos', 'hotels', 'restaurants', 'construction'];
 // The Solutions menu: each industry page, with its icon and a one-line summary.
 const INDUSTRY_ICON = { schools: 'school', healthcare: 'heart', banks: 'bank', ngos: 'hands', hotels: 'bed', restaurants: 'utensils', construction: 'hardhat' };
@@ -27,11 +32,11 @@ const themeControl = (p) => `<div class="theme-control" role="group" ${p.at({ 'a
 
 export function header(p, current) {
   const cur = (name) => (current === name ? ' aria-current="page"' : '');
-  const tiles = PRODUCT.map(([name, ico, col]) => {
+  const tiles = MENU.map(([name, ico, col]) => {
     const key = name === 'pricing' ? 'plans' : name;
     return `<a class="mega-tile" href="${url(name)}"${cur(name)} style="--c:var(${col})"><span class="mega-ico">${icon(ico)}</span><span class="mega-txt"><b>${p.t(`siteShell.product.${key}`)}</b>${p.e('span', `shell.menu.${key}`)}</span></a>`;
   }).join('');
-  const mobileTiles = PRODUCT.map(([name, ico, col]) => {
+  const mobileTiles = MENU.map(([name, ico, col]) => {
     const key = name === 'pricing' ? 'plans' : name;
     return `<a href="${url(name)}" style="--c:var(${col})"><span class="mega-ico">${icon(ico)}</span>${p.e('span', `siteShell.product.${key}`)}</a>`;
   }).join('');
@@ -104,7 +109,7 @@ export function footer(p, current) {
           ${p.e('span', 'siteShell.footer.officeLocation', 'class="muted"')}
         </div>
       </div>
-      ${col('siteShell.footer.groups.product', PRODUCT.map(([n]) => [url(n), `siteShell.product.${n === 'pricing' ? 'plans' : n}`]))}
+      ${col('siteShell.footer.groups.product', FOOTER_PRODUCT.map(([n]) => [url(n), `siteShell.product.${n === 'pricing' ? 'plans' : n}`]))}
       ${col('siteShell.footer.groups.solutions', INDUSTRIES.map((n) => [url('solutions-' + n), `siteShell.industry.${n}`]))}
       ${col('siteShell.footer.groups.clickT', [[url('about'), 'siteShell.header.about'], [url('services'), 'siteShell.header.services'], [url('contact'), 'siteShell.header.contact'], [url('pitch-deck'), 'shell.footer.pitchDeck']])}
       ${col('siteShell.footer.groups.help', [[url('support'), 'siteShell.footer.support'], [url('user-guide'), 'siteShell.footer.userGuide'], [url('android'), 'shell.footer.android']])}

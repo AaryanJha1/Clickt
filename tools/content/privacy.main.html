@@ -4,7 +4,7 @@
                 <h1 data-i18n="privacy.hero.title">Privacy Statement</h1>
                 <p class="prose-lead" data-i18n="privacy.hero.lead">Clickt is committed to keeping your information private, minimal, and under your control. This statement explains what we collect, why we collect it, and what you can do about it.</p>
                 <p data-i18n="privacy.hero.body">Clickt is a product of Click T. Pvt Ltd. ("Clickt", "we", "our", "us"). References to "Clickt" throughout this statement and across click-t.com refer to Click T. Pvt Ltd.</p>
-                <span class="policy-meta"><strong data-i18n="privacy.hero.lastUpdatedLabel">Last updated:</strong> October 6, 2026</span>
+                <span class="policy-meta"><strong data-i18n="privacy.hero.lastUpdatedLabel">Last updated:</strong> December 31, 2026</span>
 
                 <h2>
                     <span class="prose-section-num" aria-hidden="true">1</span>
@@ -12,10 +12,10 @@
                 </h2>
                 <p data-i18n="privacy.section1.body">We collect only what is necessary to run Clickt on Apple and Android devices.</p>
                 <ul>
-                    <li data-i18n-html="privacy.section1.item1"><strong>Account details</strong> you provide - your name and email address when you sign up.</li>
+                    <li data-i18n-html="privacy.section1.item1"><strong>Account details</strong> you provide - your name, username, email address and date of birth when you sign up. We use your date of birth to check that you are at least 13.</li>
                     <li data-i18n-html="privacy.section1.item2"><strong>Workspace content</strong> you create - tasks, checklists, workflows, Builder datasets, Presentation decks, and team collaboration activity.</li>
                     <li data-i18n-html="privacy.section1.itemNotes"><strong>Notes and meeting transcripts</strong> you create in Notes - these are stored on your device, not on Clickt's servers.</li>
-                    <li data-i18n-html="privacy.section1.item3"><strong>Essential technical data</strong> required to keep the app working correctly, such as error logs and performance signals.</li>
+                    <li data-i18n-html="privacy.section1.item3"><strong>Essential technical data</strong> required to keep the app working correctly, such as error logs and performance signals. On Android, this includes basic usage statistics from Google Analytics for Firebase, such as app opens, device type and approximate region.</li>
                 </ul>
                 <div class="prose-callout" data-i18n="privacy.section1.callout">
                     We do not collect advertising identifiers, sell your data to third parties, or build profiles for ad targeting.
@@ -23,8 +23,22 @@
 
                 <h3 data-i18n="privacy.notes.heading">Notes, microphone and speech recognition</h3>
                 <p data-i18n="privacy.notes.body1">Notes, folders and meeting transcripts stay on your device, in private storage for your account. We do not upload them to Clickt, and they do not sync between devices. When you delete a note, it is removed from your device.</p>
-                <p data-i18n="privacy.notes.body2">If you choose Record meeting, Clickt asks for microphone and speech recognition permission only after you accept a consent notice, and it records only while the recording screen is open. The audio is written to a temporary private file and deleted when the transcript is saved, or when you cancel. Clickt does not upload raw audio to its servers. Your device's speech recognition service, provided by Apple or Google, may process your speech under its own terms.</p>
-                <p data-i18n="privacy.notes.body3">Clickt does not identify speakers, record in the background, or capture phone calls or system audio. You are responsible for telling the people you record and for following the recording laws that apply to you.</p>
+                <p data-i18n="privacy.notes.body2">If you choose Record meeting, Clickt asks for microphone permission, and speech recognition permission where your device needs it, only after you accept a consent notice. Recording can continue while your screen is locked or you use another app, until you stop it. On Android, a notification shows that recording is on. The recording is saved on your device so you can play it back. Clickt deletes it after 30 days, the next time you open Notes, and you can delete it sooner and keep the transcript. On Android 8 to 12, only the recording is saved, without a transcript. Clickt does not upload recordings to its servers or include them in your device's backups. Transcripts and notes can be included in those backups. Your device's speech recognition service, provided by Apple or Google, may process your speech under its own terms.</p>
+                <p data-i18n="privacy.notes.body3">On supported devices, Clickt can group a transcript by speaker, such as "Speaker 1" and "Speaker 2". This happens on your device. Clickt does not work out who a speaker is. Clickt does not capture phone calls or system audio. You are responsible for telling the people you record and for following the recording laws that apply to you.</p>
+
+                <h3 data-i18n="privacy.calendar.heading">Google Calendar (optional)</h3>
+                <p data-i18n="privacy.calendar.body1">If you connect Google Calendar, Clickt asks Google for permission to read your list of calendars and your events, and for your Google account's email address. On Apple devices, it also asks for your basic Google profile. Clickt cannot add, change or delete anything in your Google Calendar.</p>
+                <p data-i18n="privacy.calendar.body2">Clickt reads events from about the last 45 days to about a year ahead. This includes titles, times, descriptions, locations, meeting links, organisers, guests and their replies, and comments guests add to their replies. We use this only to show your calendar in Clickt, to tell you how many events you have, and to answer your requests to ClicktAI.</p>
+                <p data-i18n="privacy.calendar.body3">Your Google events are saved on your device, separately for each Clickt account, and may be included in your device's backups. Clickt does not send them to its servers, sell them, or use them for advertising. Clickt does not use Google Calendar data to develop, improve or train general AI models.</p>
+                <p data-i18n="privacy.calendar.body4">If a message to ClicktAI seems to be about your calendar, Clickt can send event details, such as titles, times and descriptions, to the AI provider described in section 4. Clickt decides this on your device by looking for words, times and dates, so a word such as "meeting" or "week" can include events even if you meant something else. Event details already in your chat can be sent again with later messages.</p>
+                <p data-i18n="privacy.calendar.body5">On Android, Clickt can also update your events in the background and send a morning notification with the number of events that day, without their names. You can turn this off in Settings.</p>
+                <p data-i18n="privacy.calendar.body6">You can hide calendars or disconnect Google Calendar in Clickt at any time. Disconnecting removes your saved Google events from that device. You can also remove Clickt's access in your Google Account, which stops new updates.</p>
+                <p data-i18n-html="privacy.calendar.body7">Clickt's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+                <h3 data-i18n="privacy.reports.heading">Reports and blocking</h3>
+                <p data-i18n="privacy.reports.body1">In Clickt for Android, you can report a ClicktAI answer, something in Teams, or a person. A report contains the reported text, your reason, any note you add, your app version and, if you're signed in, your account. For a ClicktAI answer, it also names the AI provider and the feature you used, but not your question or the rest of your chat. We use reports to review and act on harmful content. We do not tell the person you reported who reported them.</p>
+                <p data-i18n="privacy.reports.body2">You can also block people in Teams. Your list of blocked people is saved with your account and deleted with it. We do not tell people that you blocked them.</p>
+                <p data-i18n="privacy.reports.body3">If you delete your account, reports you sent are kept without your account attached. Reports about an account can be kept after it is deleted, for as long as we need them to keep people safe or meet legal obligations.</p>
 
                 <h2>
                     <span class="prose-section-num" aria-hidden="true">2</span>
@@ -50,12 +64,13 @@
                     <span class="prose-section-num" aria-hidden="true">4</span>
                     <span data-i18n="privacy.section4.heading">ClicktAI and third-party AI providers</span>
                 </h2>
-                <p data-i18n="privacy.section4.body1">ClicktAI Copilots work within each module. When you send a request, the relevant content from that module - and only that content - is sent to an AI provider to generate a proposal. No action is applied to your workspace until you review and approve it.</p>
+                <p data-i18n="privacy.section4.body1">When you send a request to a Copilot, the relevant content from that module is sent to an AI provider to generate a proposal. ClicktAI's main chat works across Clickt. To understand your request, it can send names and titles from across the app, such as your teams, open Checklist items, datasets, decks, notes and deadlines, together with the details your request needs. Names of recorded meetings are not included in that list. No action is applied to your workspace until you review and approve it.</p>
                 <p data-i18n="privacy.section4.body2">On the Free plan, you connect your own AI provider API key. Your requests are then governed directly by that provider's own terms and privacy policy, and Clickt does not control how that provider handles your data once your request reaches it. On Business, your organization's administrator assigns a Clickt-approved AI provider to the users whose work needs it. In both cases, Clickt does not store or transmit your AI provider credentials beyond what is needed to process each request.</p>
                 <p data-i18n="privacy.section4.body3">We select AI providers who commit contractually not to use your workspace content to train their general-purpose models, and we require the same commitment from any provider we add in the future.</p>
                 <p data-i18n-html="privacy.section4.body4">AI-generated suggestions may be inaccurate, incomplete, or unsuitable for your purpose. You are responsible for reviewing every proposal before approving it - Clickt does not warrant the accuracy of any AI-generated content. See our <a href="/pages/terms.html">Terms of Service</a> for the full acceptable-use terms covering ClicktAI.</p>
 
                 <p data-i18n="privacy.section4.bodyNotes">In Notes, Create with AI and Extract Work send only the note text, topic or instructions you choose to submit, and only when you ask. The results are drafts. Nothing is saved, and no Checklist item or Teams record is created, until you review and confirm it.</p>
+                <p data-i18n="privacy.section4.bodyWeb">When Clickt researches a presentation on the web, it sends a search to DuckDuckGo. On Android, this is up to 200 characters of what you typed. In version 1.1.1 on Apple devices, it can also include recent chat messages and text from files you attached, and Clickt can open web pages from the results. DuckDuckGo, and any website opened, can see your IP address. The results are sent to your AI provider.</p>
 
                 <h2>
                     <span class="prose-section-num" aria-hidden="true">5</span>
@@ -83,7 +98,7 @@
                 <h3 data-i18n="privacy.accountDeletion.requestHeading">Request deletion if you cannot sign in</h3>
                 <p data-i18n-html="privacy.accountDeletion.requestBody">Email <a href="mailto:clickt@click-t.com?subject=Account%20deletion%20request">clickt@click-t.com</a> from the email address associated with your account. Use the subject “Account deletion request” and include your username or account email. Do not send your password. We may ask for information needed to verify that the request is yours.</p>
                 <h3 data-i18n="privacy.accountDeletion.dataHeading">What happens to your data</h3>
-                <p data-i18n="privacy.accountDeletion.dataBody">We delete your authentication account, profile and username, account-private workspace content, device tokens, notifications, and related private records. We remove your membership from shared workspaces. Shared workspace records needed by other members may remain, but they are no longer linked to your deleted account.</p>
+                <p data-i18n="privacy.accountDeletion.dataBody">We delete your authentication account, profile and username, account-private workspace content, device tokens, notifications, and related private records. We remove your membership from shared workspaces. Shared workspace records needed by other members may remain, but they are no longer linked to your deleted account. Reports are handled as described in "Reports and blocking".</p>
                 <p data-i18n="privacy.accountDeletion.retentionBody">Deletion is permanent once completed. We retain only information that we are required to keep by applicable law, and only for the legally required retention period.</p>
 
                 <h2 id="data-deletion">
